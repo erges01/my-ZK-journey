@@ -1,0 +1,19 @@
+/learning-zk
+│
+├── /math-basics           # Phase 1
+│   ├── modular_arithmetic.ts  # Simple scripts verifying math concepts
+│   └── finite_fields.rs       # Your Rust implementation of field math
+│
+├── /circom-circuits       # Phase 2
+│   ├── /multiplier            # "Hello World" circuit
+│   ├── /sudoku-verifier       # Intermediate circuit
+│   └── /whitelist             # Membership proof circuit
+│
+├── /rust-plonk            # Phase 3
+│   ├── /simple-halo2          # Basic Halo2 gates
+│   └── /mini-rollup           # Attempting a tiny rollup logic
+│
+├── /audits                # Phase 4
+│   └── tornado-cash-notes.md  # Your notes reading other people's code
+│
+└── README.md              # The most important file (Your "Dev Log")

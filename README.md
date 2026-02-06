@@ -26,7 +26,7 @@ A technical log documenting my journey to Zero-Knowledge Cryptography Engineerin
 
 ## 📝 Dev Log
 
-### [Date: YYYY-MM-DD] - Project Initialization
+### [Date: 2026-02-06] - Project Initialization
 - **Focus:** Setting up the repository and environment.
 - **Learned:** Established the learning roadmap.
 - **Next:** tackling Modular Arithmetic in Phase 1.
@@ -35,6 +35,6 @@ A technical log documenting my journey to Zero-Knowledge Cryptography Engineerin
 
 ## 📂 Repository Structure
 - `/math basics`: TypeScript/Rust scripts for raw cryptographic math.
-- `circom circuits`: Circuits written in Circom + SnarkJS integration.
+- `/circom circuits`: Circuits written in Circom + SnarkJS integration.
 - `/rust halo2`: Advanced circuits using the Halo2 proving system.
 - `/audits and security`: Notes on vulnerabilities and audit reports.
