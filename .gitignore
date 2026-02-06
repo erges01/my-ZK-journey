@@ -1,0 +1,17 @@
+# Standard Dependencies
+node_modules/
+target/
+.env
+
+# ZK Build Artifacts (These get huge)
+*.r1cs
+*.zkey
+*.ptau
+*.wtns
+*.vkey
+proof.json
+public.json
+
+# IDE
+.vscode/
+.DS_Store
