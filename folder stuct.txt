@@ -10,7 +10,7 @@
 │   └── /whitelist             # Membership proof circuit
 │
 ├── /rust-plonk            # Phase 3
-│   ├── /simple-halo2          # Basic Halo2 gates
+│   ├── /simple-halo2          # Basic Halo2 gate
 │   └── /mini-rollup           # Attempting a tiny rollup logic
 │
 ├── /audits                # Phase 4
